@@ -9,7 +9,7 @@ An observational study on physical data exposure and privacy risks associated wi
 Upon entry for consultation, visitors write their details into a shared paper record book. 
 The log collects:
 * Full Name
-* Student Registration Number
+* Facility identification Number
 * Phone Number
 * Age & Department
 
